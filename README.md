@@ -15,7 +15,8 @@ npm run dev
 
 ## 内容维护
 
-- 在 `site/notes/` 新建 Markdown 文件，参照现有文章填写 `title`、`description`、`category` 和 `order`。最新文章按 `order` 从大到小排列。
+- 在 `site/notes/` 新建 Markdown 文件，参照现有文章填写 `title`、`description`、`category`、`tags`、`reviewed` 和 `order`。知识库也收录 `site/frontier.md`。首页显示前四篇，先按内容核对日期倒序，同日按 `order` 倒序。阅读时间按每分钟约 300 个汉字或英文单词估算。
+- 发布前复查原文，`reviewed` 填实际核对日期（如 `'2026-12-28'`），不随构建自动刷新。涉及新功能的文章请写明 `version`、适用端、发布阶段和官方出处，区分发布说明、实际测试和演示材料。下次报道相关功能时，先检查旧文是否需要更新。
 - 首页栏目在 `site/.vitepress/theme/Home.vue`，导航与搜索在 `site/.vitepress/config.mjs`。
 - 公众号介绍在 `site/about.md`，头像和微信推广图在 `site/public/`。替换横幅时请检查手机端，窄屏样式会显示原图最左边的正方形区域。
 - 旧站入口在 [前端技术与开源项目](site/archive.md)。示例文档和工具页由原静态页面恢复。

@@ -458,3 +458,20 @@ html:not(.dark) .visual img {
     border: none;
   }
 }
+.all-notes {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--vp-c-brand-1);
+  font-size: 14px;
+  font-weight: 500;
+}
+.all-notes:hover {
+  text-decoration: underline;
+}
+
+.note-info + main .vp-doc h1,
+.reading .note h3 {
+  text-wrap: balance;
+}

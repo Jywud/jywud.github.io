@@ -18,7 +18,7 @@ export default defineConfig({
     logo: '/avatar.webp',
     nav: [
       { text: '首页', link: '/' },
-      { text: 'AI 学堂', link: '/notes/context' },
+      { text: 'AI 知识库', link: '/library' },
       { text: 'AI 产品', link: '/notes/products' },
       { text: '工具导航', link: '/tools' },
       { text: '实践笔记', link: '/notes/practice' },

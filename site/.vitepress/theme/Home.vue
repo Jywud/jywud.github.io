@@ -70,8 +70,11 @@ const topics = [
       </section>
       <section class="reading">
         <div>
-          <h2 class="section-title">最新文章 <span>NOTES</span></h2>
-          <a class="note" v-for="note in notes" :key="note.url" :href="note.url">
+          <h2 class="section-title">
+            最新文章 <span>NOTES</span>
+            <a class="all-notes" href="/library.html">全部文章 <ArrowRight :size="16" /></a>
+          </h2>
+          <a class="note" v-for="note in notes.slice(0, 4)" :key="note.url" :href="note.url">
             <small>{{ note.category }}</small>
             <h3>{{ note.title }}</h3>
             <ArrowRight :size="18" />

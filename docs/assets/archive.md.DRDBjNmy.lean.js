@@ -1,1 +1,0 @@
-import{_ as a,o as r,c as t,ag as i}from"./chunks/framework.BHZ3XfbH.js";const b=JSON.parse('{"title":"前端技术与开源项目","description":"","frontmatter":{},"headers":[],"relativePath":"archive.md","filePath":"archive.md"}'),l={name:"archive.md"};function m(n,e,p,o,h,c){return r(),t("div",null,[...e[0]||(e[0]=[i("",7)])])}const u=a(l,[["render",m]]);export{b as __pageData,u as default};
