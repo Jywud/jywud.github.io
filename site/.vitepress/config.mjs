@@ -1,3 +1,4 @@
+import { tools } from './tools.mjs';
 import { defineConfig } from 'vitepress';
 
 const title = '大鱼AI研究室';
@@ -27,6 +28,18 @@ export default defineConfig({
     search: {
       provider: 'local',
       options: {
+        // The directory is rendered by Vue, so provide its sections to the Markdown indexer.
+        _render(src, env, md) {
+          if (env.relativePath === 'tools.md') {
+            src +=
+              '\n\n# AI 工具导航\n\n' +
+              tools
+                .map((t) => `\n\n## ${t.name} {#${t.icon}}\n\n${t.description} ${t.keywords}`)
+                .join('');
+          }
+          const html = md.render(src, env);
+          return env.frontmatter?.search === false ? '' : html;
+        },
         miniSearch: {
           options: {
             // 中文没有词间空格，为站内前缀搜索补充从每个汉字起始的词条。

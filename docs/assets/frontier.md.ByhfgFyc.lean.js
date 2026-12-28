@@ -1,0 +1,1 @@
+import{_ as r,o as a,c as t,ag as o}from"./chunks/framework.BHZ3XfbH.js";const _=JSON.parse('{"title":"AI 前沿动态","description":"","frontmatter":{},"headers":[],"relativePath":"frontier.md","filePath":"frontier.md"}'),n={name:"frontier.md"};function i(l,e,s,h,p,c){return a(),t("div",null,[...e[0]||(e[0]=[o("",8)])])}const d=r(n,[["render",i]]);export{_ as __pageData,d as default};
