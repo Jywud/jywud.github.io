@@ -9,6 +9,7 @@ import {
   FlaskConical,
   CodeXml
 } from 'lucide-vue-next';
+import Whale from './Whale.vue';
 import Subscribe from './Subscribe.vue';
 import { data as notes } from './notes.data.js';
 
@@ -37,7 +38,7 @@ const topics = [
           </div>
         </div>
         <div class="visual" aria-hidden="true">
-          <img fetchpriority="high" src="/whale.webp" width="1536" height="1024" alt="" />
+          <Whale />
         </div>
       </div>
       <svg class="sea" viewBox="0 0 1440 126" preserveAspectRatio="none" aria-hidden="true">
