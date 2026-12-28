@@ -28,7 +28,8 @@ export const catalog = {
       'https://chat.deepseek.com/',
       free,
       '分步拆解复杂问题，推敲数学和代码思路。',
-      '深度求索 推理'
+      '深度求索 推理',
+      true
     ],
     [
       'Claude',
@@ -351,8 +352,7 @@ export const catalog = {
       'https://cursor.com/',
       free,
       '在编辑器里理解项目、跨文件改代码并查看差异。',
-      '写代码 开发 IDE',
-      true
+      '写代码 开发 IDE'
     ],
     [
       'Claude Code',
@@ -410,8 +410,7 @@ export const catalog = {
       'https://www.coze.cn/',
       free,
       '连接知识库、插件和工作流，搭建问答助手。',
-      '机器人 字节跳动 Agent',
-      true
+      '机器人 字节跳动 Agent'
     ],
     [
       'Dify',
