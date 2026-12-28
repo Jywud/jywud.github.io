@@ -8,3 +8,5 @@
 *.sln
 *.sw?
 *.history
+/site/.vitepress/cache/
+/site/.vitepress/dist/
